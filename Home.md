@@ -13,5 +13,6 @@
     -   セレクタ
     -   NSInvocation
     -   NSMethodSignature
+-   メソッドの動的な追加
 -   ARC
 
